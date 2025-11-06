@@ -1,0 +1,10 @@
+function calculatePerimeter(a, b, c) {
+  return a + b + c;
+}
+
+let num1 = 5;
+let num2 = 7;
+let num3 = 10;
+
+let perimeter = calculatePerimeter(num1, num2, num3);
+console.log("Triangle's perimeter is:", perimeter);
